@@ -1,5 +1,5 @@
 #'
-#' A list of plots that can be passed to Capsis Web API
+#' A list of plots that can be passed to Artemis or Artemis-2014 variants
 #'
 #' @docType data
 #'
@@ -10,6 +10,20 @@
 #' @examples
 #' data(STR_RE2_70)
 "STR_RE2_70"
+
+
+#'
+#' A plot that can be passed to the Trillium variant
+#'
+#' @docType data
+#'
+#' @usage data(TrilliumPlotExample)
+#'
+#' @keywords datasets
+#'
+#' @examples
+#' data(TrilliumPlotExample)
+"TrilliumPlotExample"
 
 VersionWarningStr <- "VersionWarning"
 MessageToClientStr <- "MessageToClient"

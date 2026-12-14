@@ -3,7 +3,7 @@
 \docType{data}
 \name{STR_RE2_70}
 \alias{STR_RE2_70}
-\title{A list of plots that can be passed to Capsis Web API}
+\title{A list of plots that can be passed to Artemis or Artemis-2014 variants}
 \format{
 An object of class \code{data.frame} with 2047 rows and 16 columns.
 }
@@ -11,7 +11,7 @@ An object of class \code{data.frame} with 2047 rows and 16 columns.
 data(STR_RE2_70)
 }
 \description{
-A list of plots that can be passed to Capsis Web API
+A list of plots that can be passed to Artemis or Artemis-2014 variants
 }
 \examples{
 data(STR_RE2_70)
